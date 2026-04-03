@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)file:///Users/apple/Downloads/drsharma-clinic_1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dr. Sharma&#39;s Multi-Specialty Clinic – Expert care with compassion. Book your appointment today.">
+<title>Dr. Sharma's Clinic | Expert Medical Care</title>
+<link href="./Dr. Sharma&#39;s Clinic _ Expert Medical Care_files/css2" rel="stylesheet">
+<style>
+:root {
+  --navy:#0B2545;--blue:#1A6BB5;--sky:#3EA8DD;--mint:#3ECFB2;--mint-d:#2fb89f;
+  --mint-l:#E6FAF7;--blue-l:#EBF4FC;--white:#fff;--off:#F8FAFB;
+  --g100:#F1F5F9;--g200:#E2E8F0;--g400:#94A3B8;--g600:#475569;--g800:#1E293B;
+  --sh:0 4px 24px rgba(11,37,69,.10);--sh2:0 12px 48px rgba(11,37,69,.14);
+  --r:16px;--rp:999px;--td:.3s cubic-bezier(.4,0,.2,1);
+  --display:'Playfair Display',serif;--body:'DM Sans',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--g800);background:var(--white);overflow-x:hidden;line-height:1.6}
+h1,h2,h3{font-family:var(--display);line-height:1.2}
+h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:700}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:600}
+h3{font-size:1.15rem;font-weight:600}
+a{text-decoration:none;color:inherit}
+p{color:var(--g600);font-size:1rem}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:88px 0}
+.lbl{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+.hd{margin-bottom:14px;color:var(--navy)}
+.sub{font-size:1.05rem;color:var(--g600);max-width:540px}
+.hdr-blk{margin-bottom:52px}
+.hdr-blk.c{text-align:center}.hdr-blk.c .sub{margin:0 auto}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:var(--rp);font-family:var(--body);font-size:.93rem;font-weight:600;cursor:pointer;border:none;transition:var(--td);white-space:nowrap}
+.btn-p{background:var(--blue);color:#fff;box-shadow:0 4px 18px rgba(26,107,181,.32)}
+.btn-p:hover{background:var(--navy);transform:translateY(-2px);box-shadow:0 8px 28px rgba(11,37,69,.28)}
+.btn-o{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.btn-o:hover{background:var(--blue);color:#fff}
+.btn-m{background:var(--mint);color:#fff;box-shadow:0 4px 18px rgba(62,207,178,.3)}
+.btn-m:hover{background:var(--mint-d);transform:translateY(-2px)}
+.btn-w{background:#25D366;color:#fff;box-shadow:0 4px 18px rgba(37,211,102,.3)}
+.btn-w:hover{background:#1ebe5d;transform:translateY(-2px)}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;transition:var(--td)}
+header.sc{background:rgba(255,255,255,.97);backdrop-filter:blur(14px);box-shadow:0 1px 3px rgba(11,37,69,.08)}
+.hi{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-i{width:38px;height:38px;background:var(--blue);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.logo-t{font-family:var(--display);font-size:1.1rem;font-weight:700;color:var(--navy);line-height:1.1}
+.logo-t span{display:block;font-family:var(--body);font-size:.68rem;font-weight:500;color:var(--g400);letter-spacing:.1em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:4px}
+nav a{font-size:.88rem;font-weight:500;color:var(--g600);padding:7px 13px;border-radius:var(--rp);transition:var(--td)}
+nav a:hover,nav a.act{color:var(--blue);background:var(--blue-l)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.hbg span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:var(--td)}
+.mob-nav{display:none;position:fixed;inset:0;background:#fff;z-index:999;padding:88px 24px 40px;flex-direction:column;gap:6px}
+.mob-nav a{font-size:1.15rem;font-weight:500;color:var(--navy);padding:13px 18px;border-radius:10px;border-bottom:1px solid var(--g100)}
+.mob-nav.open{display:flex}
+
+/* HERO */
+.hero{padding-top:70px;min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,#EBF4FC 0%,#F0FBF8 55%,#EBF4FC 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:550px;height:550px;background:radial-gradient(circle,rgba(62,207,178,.12) 0%,transparent 70%);border-radius:50%}
+.hero-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--g200);border-radius:var(--rp);padding:6px 16px 6px 8px;font-size:.8rem;font-weight:500;color:var(--g600);margin-bottom:22px;box-shadow:0 1px 6px rgba(11,37,69,.07)}
+.hdot{width:8px;height:8px;background:var(--mint);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero-sub{font-size:1.08rem;color:var(--g600);margin:18px 0 34px;max-width:460px}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:44px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.s-card{background:#fff;border-radius:10px;padding:15px 18px;box-shadow:0 1px 4px rgba(11,37,69,.07);border:1px solid var(--g200)}
+.s-num{font-family:var(--display);font-size:1.75rem;font-weight:700;color:var(--navy);line-height:1}
+.s-num sup{font-size:.95rem}
+.s-lbl{font-size:.76rem;color:var(--g400);margin-top:3px;font-weight:500}
+
+/* TRUST */
+.trust{background:var(--navy);padding:68px 0}
+.trust-g{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.trust-i{text-align:center}
+.t-num{font-family:var(--display);font-size:2.8rem;font-weight:700;color:#fff;line-height:1}
+.t-num span{color:var(--mint)}
+.t-lbl{font-size:.88rem;color:rgba(255,255,255,.6);margin-top:7px}
+
+/* ABOUT */
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.abt-img{position:relative}
+.abt-badge{position:absolute;bottom:-18px;right:-18px;background:var(--navy);color:#fff;border-radius:14px;padding:18px 22px;text-align:center}
+.abt-b-num{font-family:var(--display);font-size:1.6rem;font-weight:700;line-height:1.1}
+.abt-b-t{font-size:.78rem;opacity:.75;margin-top:4px}
+.quals{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 28px}
+.qtag{background:var(--blue-l);color:var(--blue);font-size:.8rem;font-weight:600;padding:5px 13px;border-radius:var(--rp)}
+.abt-feats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.abt-f{display:flex;align-items:flex-start;gap:11px}
+.f-ico{width:34px;height:34px;background:var(--mint-l);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+
+/* SERVICES */
+.services{background:var(--off)}
+.srv-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.srv-c{background:#fff;border-radius:var(--r);padding:30px 26px;box-shadow:0 1px 3px rgba(11,37,69,.07);border:1px solid var(--g200);transition:var(--td);position:relative;overflow:hidden;cursor:pointer}
+.srv-c::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--mint));transform:scaleX(0);transform-origin:left;transition:var(--td)}
+.srv-c:hover{transform:translateY(-6px);box-shadow:var(--sh2);border-color:transparent}
+.srv-c:hover::before{transform:scaleX(1)}
+.srv-icon{width:60px;height:60px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:var(--td)}
+.srv-c:hover .srv-icon{transform:scale(1.08)}
+.srv-c h3{color:var(--navy);margin-bottom:9px}
+.srv-c p{font-size:.87rem}
+.srv-lnk{display:inline-flex;align-items:center;gap:5px;margin-top:14px;font-size:.83rem;font-weight:600;color:var(--blue);transition:var(--td)}
+.srv-lnk:hover{gap:10px}
+
+/* TESTIMONIALS */
+.tst-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tst-c{background:var(--off);border-radius:var(--r);padding:26px;border:1px solid var(--g200);position:relative}
+.tst-c::before{content:'"';position:absolute;top:14px;right:18px;font-family:var(--display);font-size:3.8rem;color:var(--mint);line-height:1;opacity:.35}
+.stars{color:#F59E0B;font-size:.83rem;letter-spacing:3px;margin-bottom:12px}
+.tst-t{font-size:.9rem;color:var(--g600);line-height:1.7;margin-bottom:18px}
+.tst-a{display:flex;align-items:center;gap:11px}
+.av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--mint));display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:700;color:#fff;font-family:var(--display);flex-shrink:0}
+.an{font-weight:600;font-size:.9rem;color:var(--navy)}
+.ad{font-size:.76rem;color:var(--g400)}
+
+/* APPOINTMENT */
+.appt{background:linear-gradient(135deg,var(--blue-l),var(--mint-l))}
+.appt-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.c-quick{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.c-item{display:flex;align-items:center;gap:13px}
+.c-ico{width:42px;height:42px;background:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.15rem;box-shadow:var(--sh);flex-shrink:0}
+.c-txt strong{display:block;font-size:.87rem;color:var(--navy)}
+.c-txt span{font-size:.8rem;color:var(--g400)}
+.form-card{background:#fff;border-radius:var(--r);padding:34px;box-shadow:var(--sh)}
+.form-card h3{color:var(--navy);margin-bottom:22px;font-size:1.25rem}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-size:.8rem;font-weight:600;color:var(--g600);margin-bottom:5px}
+.fg input,.fg select,.fg textarea{width:100%;padding:10px 13px;border:1.5px solid var(--g200);border-radius:9px;font-family:var(--body);font-size:.88rem;color:var(--navy);background:#fff;transition:var(--td);outline:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,107,181,.1)}
+.fg textarea{resize:vertical;min-height:85px}
+.f-btns{display:flex;gap:11px;flex-wrap:wrap}
+.f-ok{display:none;background:var(--mint-l);border:1px solid var(--mint);border-radius:9px;padding:14px 18px;text-align:center;color:#0d7a68;font-weight:600;margin-top:14px;font-size:.88rem;animation:fi .4s ease}
+.f-ok.show{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wa-preview{background:#e9fbe9;border-left:4px solid #25D366;border-radius:8px;padding:12px 15px;font-size:.82rem;color:#145c14;margin-top:10px;display:none}
+.wa-preview.show{display:block}
+
+/* CONTACT */
+.contact-g{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start}
+.info-cards{display:flex;flex-direction:column;gap:18px;margin-top:28px}
+.i-card{background:var(--off);border-radius:10px;padding:18px 20px;display:flex;align-items:flex-start;gap:13px;border:1px solid var(--g200)}
+.i-card-ico{font-size:1.35rem;width:40px;flex-shrink:0}
+.i-lbl{font-size:.76rem;font-weight:600;color:var(--g400);text-transform:uppercase;letter-spacing:.06em}
+.i-val{font-size:.93rem;font-weight:500;color:var(--navy);margin-top:3px}
+.hrs-t{font-size:.83rem;margin-top:6px}
+.hrs-t tr td{padding:2px 0;color:var(--g600)}
+.hrs-t tr td:first-child{font-weight:600;color:var(--navy);padding-right:14px}
+.map-frame{border-radius:var(--r);overflow:hidden;height:420px;background:var(--g100);box-shadow:0 1px 4px rgba(11,37,69,.07);border:1px solid var(--g200)}
+.map-frame iframe{width:100%;height:100%;border:none}
+
+/* CTA */
+.cta-s{background:linear-gradient(135deg,var(--navy),#1a3a6b);padding:88px 0;text-align:center;position:relative;overflow:hidden}
+.cta-s::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(62,207,178,.15) 0%,transparent 60%)}
+.cta-s h2{color:#fff;margin-bottom:14px;position:relative}
+.cta-s p{color:rgba(255,255,255,.7);font-size:1.05rem;max-width:490px;margin:0 auto 32px;position:relative}
+.cta-btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;position:relative}
+
+/* FOOTER */
+footer{background:var(--g800);padding:58px 0 30px}
+.ft-g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:38px;margin-bottom:44px}
+.ft-brand p{font-size:.86rem;color:rgba(255,255,255,.45);margin:14px 0 22px;max-width:270px}
+.ft-social{display:flex;gap:9px}
+.s-btn{width:34px;height:34px;background:rgba(255,255,255,.08);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.83rem;color:rgba(255,255,255,.55);transition:var(--td)}
+.s-btn:hover{background:var(--blue);color:#fff}
+.ft-col h4{font-family:var(--body);font-size:.82rem;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.ft-col ul li a{font-size:.86rem;color:rgba(255,255,255,.45);transition:var(--td)}
+.ft-col ul li a:hover{color:var(--mint)}
+.ft-bot{border-top:1px solid rgba(255,255,255,.08);padding-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.ft-bot p{font-size:.8rem;color:rgba(255,255,255,.3)}
+
+/* FLOATS */
+.fl-g{position:fixed;bottom:26px;right:22px;display:flex;flex-direction:column;gap:11px;z-index:900}
+.fl-b{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.35rem;box-shadow:0 4px 20px rgba(0,0,0,.2);transition:var(--td);cursor:pointer;border:none}
+.fl-b:hover{transform:scale(1.1)}
+.fl-wa{background:#25D366}
+.fl-call{background:var(--blue)}
+
+/* ANIMATIONS */
+.fu{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.fu.vis{opacity:1;transform:none}
+.fi2{opacity:0;transition:opacity .7s ease}
+.fi2.vis{opacity:1}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .ft-g{grid-template-columns:1fr 1fr}
+  .srv-g{grid-template-columns:repeat(2,1fr)}
+  .tst-g{grid-template-columns:repeat(2,1fr)}
+  .trust-g{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  nav,.header-cta{display:none}
+  .hbg{display:flex}
+  .hero-g,.about-g,.appt-g,.contact-g{grid-template-columns:1fr}
+  .hero-img{display:none}
+  .hero{min-height:auto;padding:98px 0 58px}
+  .srv-g,.tst-g{grid-template-columns:1fr}
+  .trust-g{grid-template-columns:repeat(2,1fr)}
+  .ft-g{grid-template-columns:1fr}
+  .ft-bot{flex-direction:column;text-align:center}
+  .frow{grid-template-columns:1fr}
+  .abt-feats{grid-template-columns:1fr}
+  .map-frame{height:280px}
+  .abt-badge{right:0;bottom:-10px}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2rem}
+  .hero-acts{flex-direction:column}
+  .hero-acts .btn{justify-content:center}
+  .hero-stats{gap:10px}
+  .s-num{font-size:1.3rem}
+  .cta-btns{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="wrap">
+    <div class="hi">
+      <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#home" class="logo">
+        <div class="logo-i">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+            <rect x="9.5" y="3" width="3" height="16" rx="1.5" fill="white"></rect>
+            <rect x="3" y="9.5" width="16" height="3" rx="1.5" fill="white"></rect>
+          </svg>
+        </div>
+        <div class="logo-t">Dr. Sharma's Clinic<span>Multi-Specialty Care</span></div>
+      </a>
+      <nav id="nav">
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#home" class="act">Home</a>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#about">About</a>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Services</a>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment">Appointment</a>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#contact">Contact</a>
+      </nav>
+      <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="btn btn-p header-cta" style="margin-left:10px">Book Now</a>
+      <div class="hbg" onclick="toggleMob()"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mob">
+  <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#home" onclick="closeMob()">🏠 Home</a>
+  <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#about" onclick="closeMob()">👨‍⚕️ About</a>
+  <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services" onclick="closeMob()">🩺 Services</a>
+  <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" onclick="closeMob()">📅 Appointment</a>
+  <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#contact" onclick="closeMob()">📍 Contact</a>
+  <a href="tel:+919876543210" class="btn btn-p" style="margin-top:14px;justify-content:center">📞 Call Now</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-g">
+      <div>
+        <div class="hero-badge fi2 vis"><div class="hdot"></div>Now Accepting New Patients</div>
+        <h1 class="fu vis">Your Health,<br>Our <em>Priority</em>.</h1>
+        <p class="hero-sub fu vis">Expert multi-specialty care delivered with compassion. From routine check-ups to complex conditions — we're with you every step.</p>
+        <div class="hero-acts fu vis">
+          <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="btn btn-p">📅 Book Appointment</a>
+          <a href="tel:+919876543210" class="btn btn-o">📞 Call Now</a>
+        </div>
+        <div class="hero-stats fu vis">
+          <div class="s-card"><div class="s-num">15<sup>+</sup></div><div class="s-lbl">Years Experience</div></div>
+          <div class="s-card"><div class="s-num">20K<sup>+</sup></div><div class="s-lbl">Patients Treated</div></div>
+          <div class="s-card"><div class="s-num">4.9<sup>★</sup></div><div class="s-lbl">Patient Rating</div></div>
+        </div>
+      </div>
+
+      <!-- HERO SVG ILLUSTRATION -->
+      <div class="hero-img fi2 vis">
+        <svg viewBox="0 0 480 560" width="100%" xmlns="http://www.w3.org/2000/svg" style="filter:drop-shadow(0 20px 60px rgba(11,37,69,.15))">
+          <!-- Background card -->
+          <rect x="20" y="20" width="440" height="520" rx="36" fill="#EBF4FC"></rect>
+          <rect x="20" y="20" width="440" height="520" rx="36" fill="url(#heroGrad)" opacity=".7"></rect>
+          <defs>
+            <lineargradient id="heroGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1A6BB5" stop-opacity=".18"></stop>
+              <stop offset="100%" stop-color="#3ECFB2" stop-opacity=".12"></stop>
+            </lineargradient>
+            <lineargradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F5C5A0"></stop>
+              <stop offset="100%" stop-color="#E8A882"></stop>
+            </lineargradient>
+            <lineargradient id="coatGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffffff"></stop>
+              <stop offset="100%" stop-color="#dce9f6"></stop>
+            </lineargradient>
+            <lineargradient id="scrubGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1A6BB5"></stop>
+              <stop offset="100%" stop-color="#0f4a82"></stop>
+            </lineargradient>
+            <clippath id="cardClip"><rect x="20" y="20" width="440" height="520" rx="36"></rect></clippath>
+          </defs>
+
+          <!-- Decorative circles background -->
+          <circle cx="380" cy="100" r="80" fill="#3ECFB2" opacity=".08"></circle>
+          <circle cx="100" cy="430" r="60" fill="#1A6BB5" opacity=".07"></circle>
+          <circle cx="420" cy="440" r="50" fill="#3EA8DD" opacity=".09"></circle>
+
+          <!-- Doctor figure group, centered -->
+          <g clip-path="url(#cardClip)">
+            <!-- Coat/body -->
+            <ellipse cx="240" cy="430" rx="95" ry="30" fill="#1A6BB5" opacity=".12"></ellipse>
+            <!-- Scrubs shirt -->
+            <path d="M155 320 Q160 280 180 270 L240 260 L300 270 Q320 280 325 320 L330 440 L150 440 Z" fill="url(#scrubGrad)"></path>
+            <!-- White coat -->
+            <path d="M148 310 Q140 280 165 265 L195 258 L195 440 L148 440 Z" fill="url(#coatGrad)" stroke="#c5d8ee" stroke-width="1"></path>
+            <path d="M332 310 Q340 280 315 265 L285 258 L285 440 L332 440 Z" fill="url(#coatGrad)" stroke="#c5d8ee" stroke-width="1"></path>
+            <!-- Coat lapels -->
+            <path d="M195 258 L218 310 L240 290 L262 310 L285 258 L240 275 Z" fill="#e8f2fc" stroke="#c5d8ee" stroke-width=".8"></path>
+            <!-- Pocket -->
+            <rect x="158" y="330" width="28" height="22" rx="4" fill="#d4e9f7" stroke="#b8d4ee" stroke-width=".8"></rect>
+            <rect x="164" y="325" width="8" height="10" rx="2" fill="#3ECFB2"></rect>
+            <rect x="174" y="325" width="3" height="10" rx="1.5" fill="#1A6BB5"></rect>
+            <!-- Stethoscope around neck -->
+            <path d="M210 275 Q210 295 220 305 Q230 315 240 312 Q250 315 260 305 Q270 295 270 275" fill="none" stroke="#0B2545" stroke-width="3" stroke-linecap="round"></path>
+            <circle cx="240" cy="312" r="8" fill="#0B2545"></circle>
+            <circle cx="240" cy="312" r="5" fill="#1A6BB5"></circle>
+            <!-- Neck -->
+            <rect x="227" y="232" width="26" height="32" rx="8" fill="url(#skinGrad)"></rect>
+            <!-- Head -->
+            <ellipse cx="240" cy="200" rx="50" ry="56" fill="url(#skinGrad)"></ellipse>
+            <!-- Hair -->
+            <path d="M192 185 Q194 145 240 140 Q286 145 288 185 Q285 160 270 155 Q255 148 240 148 Q225 148 210 155 Q195 160 192 185 Z" fill="#2c1810"></path>
+            <!-- Ears -->
+            <ellipse cx="191" cy="202" rx="9" ry="13" fill="url(#skinGrad)"></ellipse>
+            <ellipse cx="289" cy="202" rx="9" ry="13" fill="url(#skinGrad)"></ellipse>
+            <!-- Eyes -->
+            <ellipse cx="220" cy="196" rx="10" ry="11" fill="white"></ellipse>
+            <ellipse cx="260" cy="196" rx="10" ry="11" fill="white"></ellipse>
+            <circle cx="222" cy="197" r="6" fill="#1a3a6b"></circle>
+            <circle cx="262" cy="197" r="6" fill="#1a3a6b"></circle>
+            <circle cx="224" cy="195" r="2.5" fill="#fff"></circle>
+            <circle cx="264" cy="195" r="2.5" fill="#fff"></circle>
+            <!-- Eyebrows -->
+            <path d="M210 183 Q220 178 232 182" stroke="#2c1810" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <path d="M248 182 Q260 178 270 183" stroke="#2c1810" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <!-- Nose -->
+            <path d="M237 205 Q236 218 232 222 Q238 225 240 224 Q242 225 248 222 Q244 218 243 205" fill="#d4956a" opacity=".5"></path>
+            <!-- Smile -->
+            <path d="M228 235 Q240 244 252 235" stroke="#c07850" stroke-width="2" fill="none" stroke-linecap="round"></path>
+            <!-- Arms -->
+            <path d="M155 310 Q130 330 125 380 Q122 400 132 410 L145 408 Q140 390 142 370 Q148 345 162 325 Z" fill="url(#coatGrad)" stroke="#c5d8ee" stroke-width="1"></path>
+            <path d="M325 310 Q350 330 355 380 Q358 400 348 410 L335 408 Q340 390 338 370 Q332 345 318 325 Z" fill="url(#coatGrad)" stroke="#c5d8ee" stroke-width="1"></path>
+            <!-- Hands -->
+            <ellipse cx="136" cy="414" rx="16" ry="12" fill="url(#skinGrad)"></ellipse>
+            <!-- Clipboard in left hand -->
+            <rect x="120" y="390" width="38" height="48" rx="5" fill="white" stroke="#b8d4ee" stroke-width="1.2"></rect>
+            <rect x="127" y="380" width="24" height="8" rx="3" fill="#94A3B8"></rect>
+            <line x1="126" y1="402" x2="152" y2="402" stroke="#E2E8F0" stroke-width="1.5"></line>
+            <line x1="126" y1="410" x2="148" y2="410" stroke="#E2E8F0" stroke-width="1.5"></line>
+            <line x1="126" y1="418" x2="150" y2="418" stroke="#E2E8F0" stroke-width="1.5"></line>
+            <line x1="126" y1="426" x2="145" y2="426" stroke="#3ECFB2" stroke-width="1.5"></line>
+            <!-- Right hand waving -->
+            <ellipse cx="344" cy="414" rx="16" ry="12" fill="url(#skinGrad)"></ellipse>
+          </g>
+
+          <!-- Floating badge: Rating -->
+          <rect x="30" y="360" width="130" height="52" rx="14" fill="white" style="filter:drop-shadow(0 4px 14px rgba(11,37,69,.13))"></rect>
+          <text x="46" y="383" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8" font-weight="600">GOOGLE RATING</text>
+          <text x="46" y="402" font-family="Playfair Display,serif" font-size="18" fill="#0B2545" font-weight="700">4.9 ★</text>
+          <text x="90" y="402" font-family="DM Sans,sans-serif" font-size="10" fill="#3ECFB2" font-weight="600">Excellent</text>
+
+          <!-- Floating badge: Experience -->
+          <rect x="320" y="50" width="140" height="58" rx="14" fill="white" style="filter:drop-shadow(0 4px 14px rgba(11,37,69,.13))"></rect>
+          <text x="340" y="75" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8" font-weight="600">EXPERIENCE</text>
+          <text x="340" y="97" font-family="Playfair Display,serif" font-size="20" fill="#0B2545" font-weight="700">15+ Years</text>
+
+          <!-- Small decorative plus signs -->
+          <text x="55" y="75" font-family="sans-serif" font-size="28" fill="#3ECFB2" opacity=".4">+</text>
+          <text x="420" y="420" font-family="sans-serif" font-size="22" fill="#1A6BB5" opacity=".35">+</text>
+          <text x="350" y="490" font-family="sans-serif" font-size="18" fill="#3ECFB2" opacity=".3">+</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAND -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-g">
+      <div class="trust-i fu" style="transition-delay: 0s;"><div class="t-num">15<span>+</span></div><div class="t-lbl">Years of Excellence</div></div>
+      <div class="trust-i fu" style="transition-delay: 0.07s;"><div class="t-num">20<span>K+</span></div><div class="t-lbl">Happy Patients</div></div>
+      <div class="trust-i fu" style="transition-delay: 0.14s;"><div class="t-num">10<span>+</span></div><div class="t-lbl">Specialities</div></div>
+      <div class="trust-i fu" style="transition-delay: 0.21s;"><div class="t-num">4.9<span>★</span></div><div class="t-lbl">Patient Rating</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="about-g">
+      <!-- ABOUT SVG ILLUSTRATION -->
+      <div class="abt-img fi2">
+        <svg viewBox="0 0 400 480" width="100%" xmlns="http://www.w3.org/2000/svg" style="filter:drop-shadow(0 16px 48px rgba(11,37,69,.12))">
+          <defs>
+            <lineargradient id="abg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1A6BB5"></stop>
+              <stop offset="100%" stop-color="#0B2545"></stop>
+            </lineargradient>
+            <lineargradient id="asg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F5C5A0"></stop>
+              <stop offset="100%" stop-color="#E0956A"></stop>
+            </lineargradient>
+            <clippath id="ac"><rect width="400" height="480" rx="28" x="0" y="0"></rect></clippath>
+          </defs>
+          <rect width="400" height="480" rx="28" fill="url(#abg)"></rect>
+          <g clip-path="url(#ac)">
+            <!-- BG decorations -->
+            <circle cx="340" cy="80" r="90" fill="#3ECFB2" opacity=".09"></circle>
+            <circle cx="60" cy="400" r="70" fill="#3EA8DD" opacity=".08"></circle>
+            <!-- Cross symbol large -->
+            <rect x="170" y="30" width="60" height="160" rx="10" fill="white" opacity=".06"></rect>
+            <rect x="120" y="80" width="160" height="60" rx="10" fill="white" opacity=".06"></rect>
+
+            <!-- Doctor sitting at desk (abstract friendly illustration) -->
+            <!-- Desk -->
+            <rect x="60" y="340" width="280" height="14" rx="7" fill="#1e5494"></rect>
+            <rect x="80" y="354" width="12" height="60" rx="6" fill="#1e5494"></rect>
+            <rect x="308" y="354" width="12" height="60" rx="6" fill="#1e5494"></rect>
+            <!-- Monitor on desk -->
+            <rect x="160" y="280" width="110" height="64" rx="8" fill="#0d3d70"></rect>
+            <rect x="166" y="286" width="98" height="50" rx="5" fill="#1A6BB5" opacity=".8"></rect>
+            <!-- Monitor screen content -->
+            <rect x="170" y="292" width="60" height="5" rx="2" fill="white" opacity=".5"></rect>
+            <rect x="170" y="302" width="45" height="3" rx="1.5" fill="white" opacity=".3"></rect>
+            <rect x="170" y="309" width="52" height="3" rx="1.5" fill="white" opacity=".3"></rect>
+            <rect x="170" y="316" width="38" height="3" rx="1.5" fill="white" opacity=".3"></rect>
+            <!-- Green pulse line on screen -->
+            <polyline points="168,325 178,325 183,312 188,332 193,318 198,325 238,325" fill="none" stroke="#3ECFB2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            <!-- Monitor stand -->
+            <rect x="208" y="344" width="14" height="12" rx="3" fill="#0d3d70"></rect>
+            <rect x="200" y="354" width="30" height="5" rx="2" fill="#0d3d70"></rect>
+            <!-- Doctor (seated, side view) -->
+            <!-- Chair -->
+            <ellipse cx="118" cy="360" rx="32" ry="10" fill="#0d3d70"></ellipse>
+            <rect x="88" y="300" width="8" height="60" rx="4" fill="#0d3d70"></rect>
+            <rect x="140" y="300" width="8" height="60" rx="4" fill="#0d3d70"></rect>
+            <rect x="82" y="240" width="10" height="65" rx="5" fill="#0d3d70"></rect>
+            <!-- Body -->
+            <path d="M88 280 Q90 250 108 244 L140 240 Q152 245 154 280 L154 355 L88 355 Z" fill="white" opacity=".85"></path>
+            <!-- Arm to desk -->
+            <path d="M148 290 Q170 295 180 310 Q175 318 168 316 Q158 305 148 300 Z" fill="url(#asg)"></path>
+            <!-- Head -->
+            <ellipse cx="120" cy="215" rx="30" ry="34" fill="url(#asg)"></ellipse>
+            <!-- Hair -->
+            <path d="M92 205 Q93 178 120 172 Q147 178 148 205 Q145 182 132 176 Q120 172 108 176 Q95 182 92 205Z" fill="#1a0f08"></path>
+            <!-- Glasses -->
+            <rect x="100" y="205" width="20" height="14" rx="6" fill="none" stroke="#0B2545" stroke-width="2"></rect>
+            <rect x="122" y="205" width="20" height="14" rx="6" fill="none" stroke="#0B2545" stroke-width="2"></rect>
+            <line x1="120" y1="212" x2="122" y2="212" stroke="#0B2545" stroke-width="1.5"></line>
+            <line x1="100" y1="212" x2="94" y2="210" stroke="#0B2545" stroke-width="1.5"></line>
+            <line x1="142" y1="212" x2="148" y2="210" stroke="#0B2545" stroke-width="1.5"></line>
+            <!-- Smile -->
+            <path d="M112 232 Q120 238 128 232" stroke="#c07850" stroke-width="1.8" fill="none" stroke-linecap="round"></path>
+          </g>
+          <!-- Floating stethoscope badge -->
+          <rect x="260" y="20" width="120" height="50" rx="12" fill="white" opacity=".95"></rect>
+          <text x="278" y="43" font-family="DM Sans,sans-serif" font-size="11" fill="#0B2545" font-weight="700">🩺 MBBS, MD</text>
+          <text x="278" y="60" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8">Certified Physician</text>
+          <!-- Award badge -->
+          <rect x="20" y="380" width="110" height="46" rx="12" fill="white" opacity=".95"></rect>
+          <text x="38" y="402" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8">AWARDED</text>
+          <text x="38" y="418" font-family="Playfair Display,serif" font-size="13" fill="#0B2545" font-weight="700">Best Clinician</text>
+        </svg>
+        <div class="abt-badge">
+          <div class="abt-b-num">MBBS<br>MD</div>
+          <div class="abt-b-t">Qualified Expert</div>
+        </div>
+      </div>
+
+      <div class="fu">
+        <div class="lbl">About Us</div>
+        <h2 class="hd">Meet Dr. Raj Sharma — Your Trusted Medical Expert</h2>
+        <p>With 15+ years across internal medicine, preventive care, and chronic disease management, Dr. Raj Sharma has earned a reputation as one of the region's most compassionate and thorough physicians.</p>
+        <p style="margin-top:10px">He completed his MBBS from AIIMS Delhi and MD in Internal Medicine from PGI Chandigarh. The clinic is equipped with modern diagnostic tools and a patient-first team dedicated to your wellbeing at every step.</p>
+        <div class="quals">
+          <span class="qtag">MBBS – AIIMS Delhi</span>
+          <span class="qtag">MD – PGI Chandigarh</span>
+          <span class="qtag">IMA Member</span>
+          <span class="qtag">FOGSI Certified</span>
+        </div>
+        <div class="abt-feats">
+          <div class="abt-f"><div class="f-ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2L11 6.5L16 7.3L12.5 10.7L13.4 16L9 13.5L4.6 16L5.5 10.7L2 7.3L7 6.5L9 2Z" fill="#3ECFB2"></path></svg></div><div><div style="font-weight:600;font-size:.88rem;color:var(--navy)">Top-Tier Education</div><div style="font-size:.78rem;color:var(--g400)">Premier institutions</div></div></div>
+          <div class="abt-f"><div class="f-ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#3ECFB2" stroke-width="1.5"></circle><path d="M9 5v5l3 2" stroke="#3ECFB2" stroke-width="1.5" stroke-linecap="round"></path></svg></div><div><div style="font-weight:600;font-size:.88rem;color:var(--navy)">Advanced Diagnostics</div><div style="font-size:.78rem;color:var(--g400)">Modern in-house lab</div></div></div>
+          <div class="abt-f"><div class="f-ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="11" rx="2" stroke="#3ECFB2" stroke-width="1.5"></rect><path d="M6 8h6M6 11h4" stroke="#3ECFB2" stroke-width="1.5" stroke-linecap="round"></path><path d="M9 4V2" stroke="#3ECFB2" stroke-width="1.5" stroke-linecap="round"></path></svg></div><div><div style="font-weight:600;font-size:.88rem;color:var(--navy)">Evidence-Based Care</div><div style="font-size:.78rem;color:var(--g400)">Latest protocols</div></div></div>
+          <div class="abt-f"><div class="f-ico"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 15.5C9 15.5 2.5 11.5 2.5 6.5a4 4 0 0 1 6.5-3.1A4 4 0 0 1 15.5 6.5c0 5-6.5 9-6.5 9Z" fill="#3ECFB2" opacity=".3" stroke="#3ECFB2" stroke-width="1.5"></path></svg></div><div><div style="font-weight:600;font-size:.88rem;color:var(--navy)">Patient-First Approach</div><div style="font-size:.78rem;color:var(--g400)">Empathy at every step</div></div></div>
+        </div>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="btn btn-p" style="margin-top:26px">Book a Consultation →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="hdr-blk c">
+      <div class="lbl">What We Treat</div>
+      <h2 class="hd">Comprehensive Medical Services</h2>
+      <p class="sub">From routine check-ups to specialized care, all under one roof.</p>
+    </div>
+    <div class="srv-g">
+
+      <!-- CARDIOLOGY -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.28s;">
+        <div class="srv-icon" style="background:#FEE2E2">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 27S4 19.5 4 11.5A6.5 6.5 0 0 1 16 7.3 6.5 6.5 0 0 1 28 11.5C28 19.5 16 27 16 27Z" fill="#EF4444" opacity=".25"></path>
+            <path d="M16 26S5 19 5 11.5a5.5 5.5 0 0 1 11-0 5.5 5.5 0 0 1 11 0C27 19 16 26 16 26Z" stroke="#EF4444" stroke-width="1.8" fill="none"></path>
+            <polyline points="8,16 11,16 13,11 16,20 18,13 20,16 24,16" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"></polyline>
+          </svg>
+        </div>
+        <h3>Cardiology</h3>
+        <p>ECG, echocardiography, hypertension management and complete heart health assessments.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+      <!-- GENERAL MEDICINE -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.35s;">
+        <div class="srv-icon" style="background:#DBEAFE">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="6" y="8" width="20" height="18" rx="3" fill="#3B82F6" opacity=".15" stroke="#3B82F6" stroke-width="1.8"></rect>
+            <path d="M14 6h4v4h-4V6Z" stroke="#3B82F6" stroke-width="1.8" fill="#DBEAFE"></path>
+            <line x1="16" y1="14" x2="16" y2="22" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="12" y1="18" x2="20" y2="18" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"></line>
+          </svg>
+        </div>
+        <h3>General Medicine</h3>
+        <p>Comprehensive adult consultations for fever, infections, fatigue and all general health concerns.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+      <!-- DIABETES -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.42s;">
+        <div class="srv-icon" style="background:#D1FAE5">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="10" fill="#10B981" opacity=".15" stroke="#10B981" stroke-width="1.8"></circle>
+            <path d="M10 16h12M16 10v12" stroke="#10B981" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="22" cy="10" r="3" fill="#10B981" opacity=".3" stroke="#10B981" stroke-width="1.5"></circle>
+            <path d="M21 10h2M22 9v2" stroke="#10B981" stroke-width="1.2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <h3>Diabetes Management</h3>
+        <p>Personalised diabetes care plans, blood sugar monitoring and lifestyle modification guidance.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+      <!-- RESPIRATORY -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.49s;">
+        <div class="srv-icon" style="background:#EDE9FE">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 8 C16 8 16 6 14 6 C10 6 7 10 7 14 C7 19 10 24 13 26 C14 27 15 26 15 25 L15 18" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" fill="none"></path>
+            <path d="M16 8 C16 8 16 6 18 6 C22 6 25 10 25 14 C25 19 22 24 19 26 C18 27 17 26 17 25 L17 18" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" fill="none"></path>
+            <line x1="16" y1="8" x2="16" y2="18" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"></line>
+            <path d="M11 17 Q11 20 13 21" stroke="#7C3AED" stroke-width="1.4" stroke-linecap="round" fill="none" opacity=".5"></path>
+            <path d="M21 17 Q21 20 19 21" stroke="#7C3AED" stroke-width="1.4" stroke-linecap="round" fill="none" opacity=".5"></path>
+          </svg>
+        </div>
+        <h3>Respiratory Care</h3>
+        <p>Asthma, COPD, chronic cough treatment with pulmonary function testing and inhaler guidance.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+      <!-- PREVENTIVE -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.56s;">
+        <div class="srv-icon" style="background:#FEF3C7">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 4 L22 8 L22 14 C22 19 19 23 16 25 C13 23 10 19 10 14 L10 8 Z" fill="#F59E0B" opacity=".2" stroke="#F59E0B" stroke-width="1.8" stroke-linejoin="round"></path>
+            <path d="M13 15 L15.5 17.5 L20 12" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>Preventive Health</h3>
+        <p>Annual wellness exams, health screenings, vaccinations and personalised preventive care plans.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+      <!-- DIAGNOSTICS -->
+      <div class="srv-c fu" onclick="location=&#39;#appointment&#39;" style="transition-delay: 0.63s;">
+        <div class="srv-icon" style="background:#E0F2FE">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="10" y="4" width="12" height="20" rx="3" fill="#0EA5E9" opacity=".15" stroke="#0EA5E9" stroke-width="1.8"></rect>
+            <path d="M10 14 C10 14 12 8 16 18 C17.5 22 20 14 20 14" stroke="#0EA5E9" stroke-width="1.8" stroke-linecap="round" fill="none"></path>
+            <circle cx="22" cy="22" r="5" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="1.8"></circle>
+            <line x1="26" y1="26" x2="29" y2="29" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="20" y1="22" x2="24" y2="22" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"></line>
+            <line x1="22" y1="20" x2="22" y2="24" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"></line>
+          </svg>
+        </div>
+        <h3>Diagnostics &amp; Lab</h3>
+        <p>In-house pathology, blood panels, thyroid profiles and advanced diagnostic tests with same-day results.</p>
+        <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="srv-lnk">Book Consult →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" id="testimonials">
+  <div class="wrap">
+    <div class="hdr-blk c">
+      <div class="lbl">Patient Stories</div>
+      <h2 class="hd">What Our Patients Say</h2>
+      <p class="sub">Real experiences from people who trusted us with their health.</p>
+    </div>
+
+    <!-- Testimonials illustration banner -->
+    <div class="fi2" style="margin-bottom:40px">
+      <svg viewBox="0 0 1100 140" width="100%" xmlns="http://www.w3.org/2000/svg" style="border-radius:16px">
+        <defs>
+          <lineargradient id="tbg" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#EBF4FC"></stop>
+            <stop offset="50%" stop-color="#E6FAF7"></stop>
+            <stop offset="100%" stop-color="#EBF4FC"></stop>
+          </lineargradient>
+        </defs>
+        <rect width="1100" height="140" rx="16" fill="url(#tbg)"></rect>
+        <!-- Decorative elements -->
+        <circle cx="80" cy="70" r="38" fill="#1A6BB5" opacity=".08"></circle>
+        <circle cx="1020" cy="70" r="38" fill="#3ECFB2" opacity=".1"></circle>
+        <text x="550" y="52" font-family="Playfair Display,serif" font-size="22" fill="#0B2545" font-weight="600" text-anchor="middle">Trusted by 20,000+ Patients Across Jaipur &amp; Rajasthan</text>
+        <!-- Star row -->
+        <text x="398" y="90" font-family="sans-serif" font-size="20" fill="#F59E0B">★★★★★</text>
+        <text x="520" y="90" font-family="DM Sans,sans-serif" font-size="14" fill="#475569">4.9 average from 2,400+ verified reviews</text>
+        <!-- Avatar circles -->
+        <circle cx="100" cy="70" r="22" fill="#1A6BB5" opacity=".2"></circle>
+        <text x="100" y="75" font-family="Playfair Display,serif" font-size="14" fill="#0B2545" text-anchor="middle" font-weight="700">RM</text>
+        <circle cx="160" cy="70" r="22" fill="#3ECFB2" opacity=".2"></circle>
+        <text x="160" y="75" font-family="Playfair Display,serif" font-size="14" fill="#0B2545" text-anchor="middle" font-weight="700">AV</text>
+        <circle cx="220" cy="70" r="22" fill="#3EA8DD" opacity=".2"></circle>
+        <text x="220" y="75" font-family="Playfair Display,serif" font-size="14" fill="#0B2545" text-anchor="middle" font-weight="700">PG</text>
+        <circle cx="280" cy="70" r="22" fill="#1A6BB5" opacity=".18"></circle>
+        <text x="280" y="75" font-family="Playfair Display,serif" font-size="14" fill="#0B2545" text-anchor="middle" font-weight="700">SK</text>
+        <text x="316" y="75" font-family="DM Sans,sans-serif" font-size="12" fill="#94A3B8">+19,996 more</text>
+      </svg>
+    </div>
+
+    <div class="tst-g">
+      <div class="tst-c fu" style="transition-delay: 0.7s;">
+        <div class="stars">★★★★★</div>
+        <p class="tst-t">Dr. Sharma is exceptional — he listened to every concern, ran thorough tests and gave a clear treatment plan. My chronic back pain is finally under control after 3 years. Highly recommend!</p>
+        <div class="tst-a"><div class="av">R</div><div><div class="an">Radhika Mehta</div><div class="ad">Patient since 2021 · Jaipur</div></div></div>
+      </div>
+      <div class="tst-c fu" style="transition-delay: 0.77s;">
+        <div class="stars">★★★★★</div>
+        <p class="tst-t">The clinic has a very calming environment and staff is incredibly warm. Dr. Sharma diagnosed my thyroid condition that two other doctors had missed completely. Life-changing care!</p>
+        <div class="tst-a"><div class="av">A</div><div><div class="an">Amit Verma</div><div class="ad">Patient since 2022 · Ajmer</div></div></div>
+      </div>
+      <div class="tst-c fu" style="transition-delay: 0.84s;">
+        <div class="stars">★★★★★</div>
+        <p class="tst-t">Best doctor in the city, no doubt. He spends quality time with each patient, explains everything clearly and truly cares. My whole family visits Dr. Sharma's clinic now.</p>
+        <div class="tst-a"><div class="av">P</div><div><div class="an">Priya Gupta</div><div class="ad">Patient since 2020 · Jaipur</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="sec appt" id="appointment">
+  <div class="wrap">
+    <div class="appt-g">
+      <div class="fu">
+        <div class="lbl">Book Your Visit</div>
+        <h2 class="hd">Schedule a Consultation Today</h2>
+        <p style="margin:14px 0 28px;font-size:1.05rem">Don't wait to feel better. Fill the form to get an instant WhatsApp confirmation — or call us directly.</p>
+
+        <!-- Contact quick info SVG banner -->
+        <svg viewBox="0 0 460 90" width="100%" xmlns="http://www.w3.org/2000/svg" style="border-radius:12px;margin-bottom:20px">
+          <rect width="460" height="90" rx="12" fill="white" opacity=".7"></rect>
+          <!-- Phone -->
+          <rect x="14" y="14" width="62" height="62" rx="10" fill="#EBF4FC"></rect>
+          <text x="45" y="53" font-family="sans-serif" font-size="22" text-anchor="middle">📞</text>
+          <text x="90" y="38" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8" font-weight="600">PHONE</text>
+          <text x="90" y="56" font-family="DM Sans,sans-serif" font-size="13" fill="#0B2545" font-weight="600">+91 98765 43210</text>
+          <!-- Divider -->
+          <line x1="205" y1="20" x2="205" y2="70" stroke="#E2E8F0" stroke-width="1"></line>
+          <!-- WhatsApp -->
+          <rect x="220" y="14" width="62" height="62" rx="10" fill="#E6FAF7"></rect>
+          <text x="251" y="53" font-family="sans-serif" font-size="22" text-anchor="middle">💬</text>
+          <text x="296" y="38" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8" font-weight="600">WHATSAPP</text>
+          <text x="296" y="56" font-family="DM Sans,sans-serif" font-size="13" fill="#0B2545" font-weight="600">Instant Booking</text>
+          <!-- Divider -->
+          <line x1="380" y1="20" x2="380" y2="70" stroke="#E2E8F0" stroke-width="1"></line>
+          <!-- Hours -->
+          <text x="398" y="38" font-family="DM Sans,sans-serif" font-size="10" fill="#94A3B8" font-weight="600">HOURS</text>
+          <text x="398" y="54" font-family="DM Sans,sans-serif" font-size="11" fill="#0B2545" font-weight="500">Mon–Sat 9–8 PM</text>
+          <text x="398" y="68" font-family="DM Sans,sans-serif" font-size="11" fill="#0B2545" font-weight="500">Sun 10–2 PM</text>
+        </svg>
+
+        <div class="c-quick">
+          <div class="c-item"><div class="c-ico">📍</div><div class="c-txt"><strong>12, Tonk Road, Near Civil Lines Metro</strong><span>Jaipur, Rajasthan – 302001</span></div></div>
+          <div class="c-item"><div class="c-ico">📞</div><div class="c-txt"><strong><a href="tel:+919876543210" style="color:var(--blue)">+91 98765 43210</a></strong><span>Call for instant booking</span></div></div>
+        </div>
+        <div style="display:flex;gap:11px;flex-wrap:wrap;margin-top:24px">
+          <a href="https://wa.me/919876543210?text=Hi+Dr+Sharma%27s+Clinic%2C+I%27d+like+to+book+an+appointment." target="_blank" class="btn btn-w">💬 Book on WhatsApp</a>
+          <a href="tel:+919876543210" class="btn btn-o">📞 Call to Book</a>
+        </div>
+      </div>
+
+      <!-- FULLY WORKING FORM -->
+      <div class="fu">
+        <div class="form-card">
+          <h3>📅 Request an Appointment</h3>
+          <form id="apptForm" onsubmit="handleForm(event)" novalidate="">
+            <div class="frow">
+              <div class="fg">
+                <label for="fname">Full Name *</label>
+                <input type="text" id="fname" placeholder="e.g. Priya Sharma" required="">
+              </div>
+              <div class="fg">
+                <label for="fphone">Phone Number *</label>
+                <input type="tel" id="fphone" placeholder="+91 98765 43210" required="">
+              </div>
+            </div>
+            <div class="fg">
+              <label for="femail">Email Address</label>
+              <input type="email" id="femail" placeholder="you@example.com">
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label for="fdate">Preferred Date *</label>
+                <input type="date" id="fdate" required="" min="2026-03-29">
+              </div>
+              <div class="fg">
+                <label for="ftime">Preferred Time *</label>
+                <select id="ftime" required="">
+                  <option value="">Select Time</option>
+                  <option>9:00 AM – 10:00 AM</option>
+                  <option>10:00 AM – 11:00 AM</option>
+                  <option>11:00 AM – 12:00 PM</option>
+                  <option>4:00 PM – 5:00 PM</option>
+                  <option>5:00 PM – 6:00 PM</option>
+                  <option>6:00 PM – 7:00 PM</option>
+                  <option>7:00 PM – 8:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="fg">
+              <label for="fservice">Service / Specialty</label>
+              <select id="fservice">
+                <option value="">Select a Service</option>
+                <option>General Consultation</option>
+                <option>Cardiology</option>
+                <option>Diabetes Management</option>
+                <option>Respiratory Care</option>
+                <option>Preventive Health Check</option>
+                <option>Diagnostics &amp; Lab Tests</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="fmsg">Symptoms / Message</label>
+              <textarea id="fmsg" placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+            </div>
+            <div id="errMsg" style="display:none;background:#FEE2E2;color:#991B1B;border-radius:8px;padding:10px 14px;font-size:.83rem;margin-bottom:12px;border:1px solid #FECACA"></div>
+            <div class="f-btns">
+              <button type="submit" class="btn btn-p" id="submitBtn" style="flex:1;justify-content:center">Confirm &amp; WhatsApp →</button>
+            </div>
+            <div class="wa-preview" id="waPreview">
+              <strong>📱 WhatsApp Message Preview</strong><br>
+              <span id="waText" style="font-family:monospace;font-size:.8rem;display:block;margin-top:4px;white-space:pre-line"></span>
+            </div>
+            <div class="f-ok" id="fOk">✅ Appointment request sent via WhatsApp! We'll confirm your slot shortly.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="contact-g">
+      <div class="fu">
+        <div class="lbl">Find Us</div>
+        <h2 class="hd">Visit Our Clinic</h2>
+        <p>Conveniently located in the heart of Jaipur. Easily accessible from all major areas with ample parking.</p>
+        <div class="info-cards">
+          <div class="i-card"><div class="i-card-ico">📍</div><div><div class="i-lbl">Address</div><div class="i-val">12, Tonk Road, Near Civil Lines Metro,<br>Jaipur, Rajasthan – 302001</div></div></div>
+          <div class="i-card"><div class="i-card-ico">📞</div><div><div class="i-lbl">Phone &amp; WhatsApp</div><div class="i-val"><a href="tel:+919876543210" style="color:var(--blue)">+91 98765 43210</a></div></div></div>
+          <div class="i-card"><div class="i-card-ico">✉️</div><div><div class="i-lbl">Email</div><div class="i-val"><a href="mailto:info@drsharma.clinic" style="color:var(--blue)">info@drsharma.clinic</a></div></div></div>
+          <div class="i-card"><div class="i-card-ico">🕐</div><div><div class="i-lbl">Working Hours</div><table class="hrs-t"><tbody><tr><td>Mon – Fri</td><td>9:00 AM – 8:00 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr><tr><td>Sunday</td><td>10:00 AM – 2:00 PM</td></tr></tbody></table></div></div>
+        </div>
+      </div>
+      <div class="fi2">
+        <div class="map-frame">
+          <iframe src="./Dr. Sharma&#39;s Clinic _ Expert Medical Care_files/embed.html" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Clinic Location"></iframe>
+        </div>
+        <a href="https://maps.google.com/?q=Tonk+Road+Jaipur" target="_blank" class="btn btn-o" style="margin-top:14px;width:100%;justify-content:center">🗺️ Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-s">
+  <div class="wrap">
+    <div class="lbl" style="color:var(--mint)">Take the First Step</div>
+    <h2>Your Health Journey Begins Here</h2>
+    <p>Don't delay your wellbeing. Book a consultation with Dr. Sharma today and experience healthcare that truly cares.</p>
+    <div class="cta-btns">
+      <a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment" class="btn btn-m">📅 Book Appointment</a>
+      <a href="https://wa.me/919876543210?text=Hi%2C+I+want+to+book+an+appointment+with+Dr.+Sharma." target="_blank" class="btn btn-w">💬 WhatsApp Us</a>
+      <a href="tel:+919876543210" class="btn" style="background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3)">📞 Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft-g">
+      <div class="ft-brand">
+        <div class="logo">
+          <div class="logo-i"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="9.5" y="3" width="3" height="16" rx="1.5" fill="white"></rect><rect x="3" y="9.5" width="16" height="3" rx="1.5" fill="white"></rect></svg></div>
+          <div class="logo-t" style="color:#fff">Dr. Sharma's Clinic<span style="color:rgba(255,255,255,.35)">Multi-Specialty Care</span></div>
+        </div>
+        <p>Compassionate, expert medical care for you and your family. Serving Jaipur since 2009.</p>
+        <div class="ft-social">
+          <a class="s-btn" href="file:///Users/apple/Downloads/drsharma-clinic_1.html#">f</a>
+          <a class="s-btn" href="file:///Users/apple/Downloads/drsharma-clinic_1.html#">in</a>
+          <a class="s-btn" href="file:///Users/apple/Downloads/drsharma-clinic_1.html#">▶</a>
+          <a class="s-btn" href="https://wa.me/919876543210">w</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#home">Home</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#about">About</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Services</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#appointment">Book Appointment</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">General Medicine</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Cardiology</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Diabetes Care</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Respiratory Care</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#services">Diagnostics &amp; Lab</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919876543210">📞 +91 98765 43210</a></li>
+          <li><a href="mailto:info@drsharma.clinic">✉️ info@drsharma.clinic</a></li>
+          <li><a href="file:///Users/apple/Downloads/drsharma-clinic_1.html#contact">📍 Tonk Road, Jaipur</a></li>
+          <li><a href="https://wa.me/919876543210">💬 WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2025 Dr. Sharma's Multi-Specialty Clinic. All rights reserved.</p>
+      <p>Designed with ❤️ for better health</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="fl-g">
+  <a href="https://wa.me/919876543210?text=Hi%2C+I%27d+like+to+book+an+appointment." target="_blank" class="fl-b fl-wa" title="WhatsApp" aria-label="WhatsApp">💬</a>
+  <a href="tel:+919876543210" class="fl-b fl-call" title="Call Now" aria-label="Call">📞</a>
+</div>
+
+<script>
+// Header scroll
+const hdr=document.getElementById('hdr');
+window.addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>20));
+
+// Mobile nav
+function toggleMob(){document.getElementById('mob').classList.toggle('open')}
+function closeMob(){document.getElementById('mob').classList.remove('open')}
+
+// Scroll animations
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.fu,.fi2').forEach(el=>obs.observe(el));
+
+// Stagger service cards
+document.querySelectorAll('.srv-g .fu,.tst-g .fu,.trust-g .fu').forEach((el,i)=>{el.style.transitionDelay=i*.07+'s'});
+
+// Active nav
+const secs=[...document.querySelectorAll('section[id]')];
+const navAs=[...document.querySelectorAll('nav a')];
+window.addEventListener('scroll',()=>{
+  let cur='';
+  secs.forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});
+  navAs.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur));
+});
+
+// Set min date to today
+const di=document.getElementById('fdate');
+if(di){di.min=new Date().toISOString().split('T')[0]}
+
+// ============================================================
+// FULLY WORKING BOOKING FORM WITH WHATSAPP REDIRECT
+// ============================================================
+function handleForm(e) {
+  e.preventDefault();
+  const err = document.getElementById('errMsg');
+  err.style.display='none';
+
+  // Collect values
+  const name    = document.getElementById('fname').value.trim();
+  const phone   = document.getElementById('fphone').value.trim();
+  const email   = document.getElementById('femail').value.trim();
+  const date    = document.getElementById('fdate').value;
+  const time    = document.getElementById('ftime').value;
+  const service = document.getElementById('fservice').value;
+  const msg     = document.getElementById('fmsg').value.trim();
+
+  // Validation
+  if(!name){showErr('Please enter your full name.');return}
+  if(!phone||phone.replace(/\D/g,'').length<10){showErr('Please enter a valid 10-digit phone number.');return}
+  if(!date){showErr('Please select a preferred date.');return}
+  if(!time){showErr('Please select a preferred time slot.');return}
+
+  // Format date nicely
+  const d=new Date(date);
+  const dateStr=d.toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+
+  // Build WhatsApp message
+  const waMsg=
+`*Appointment Request – Dr. Sharma's Clinic*
+
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}${email?`\n📧 *Email:* ${email}`:''}
+📅 *Date:* ${dateStr}
+⏰ *Time:* ${time}${service?`\n🩺 *Service:* ${service}`:''}${msg?`\n💬 *Note:* ${msg}`:''}
+
+_Sent via drsharma.clinic booking form_`;
+
+  // Show preview
+  document.getElementById('waText').textContent=waMsg;
+  document.getElementById('waPreview').classList.add('show');
+
+  // Update button state
+  const btn=document.getElementById('submitBtn');
+  btn.textContent='Opening WhatsApp... 💬';
+  btn.disabled=true;
+
+  // Open WhatsApp after short delay
+  setTimeout(()=>{
+    const encoded=encodeURIComponent(waMsg);
+    window.open('https://wa.me/919876543210?text='+encoded,'_blank');
+
+    // Show success
+    document.getElementById('fOk').classList.add('show');
+    document.getElementById('waPreview').classList.remove('show');
+    document.getElementById('apptForm').reset();
+
+    // Reset button
+    setTimeout(()=>{
+      btn.textContent='Confirm & WhatsApp →';
+      btn.disabled=false;
+      document.getElementById('fOk').classList.remove('show');
+    },6000);
+  },800);
+}
+
+function showErr(msg){
+  const e=document.getElementById('errMsg');
+  e.textContent=msg;
+  e.style.display='block';
+  e.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+
+
+</body></html>
